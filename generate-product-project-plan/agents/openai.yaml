@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品项目策划书生成器"
+  short_description: "基于证据、合规与商业闭环生成可执行的产品项目策划书"
+  default_prompt: "使用 $generate-product-project-plan 为一个新产品生成可执行、可追溯的项目策划书。"

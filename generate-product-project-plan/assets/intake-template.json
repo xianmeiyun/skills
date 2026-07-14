@@ -1,0 +1,59 @@
+{
+  "project": {
+    "product_name": "",
+    "market": "",
+    "planning_period": "",
+    "stage": "",
+    "primary_objective": "",
+    "success_metrics": [],
+    "deadline": "",
+    "budget_cap": null
+  },
+  "product": {
+    "category": "",
+    "specifications": [],
+    "features_or_ingredients": [],
+    "approved_uses": [],
+    "instructions": "",
+    "contraindications": [],
+    "storage_and_supply_constraints": [],
+    "evidence_files_or_links": [],
+    "approved_claims": [],
+    "prohibited_claims": []
+  },
+  "audience_and_market": {
+    "known_audiences": [],
+    "priority_scenarios": [],
+    "competitors": [],
+    "alternatives": [],
+    "market_data_sources": []
+  },
+  "commercial": {
+    "sales_target": null,
+    "list_price": null,
+    "expected_net_price": null,
+    "unit_variable_cost": null,
+    "platform_fee_rate": null,
+    "fulfillment_cost_per_order": null,
+    "expected_refund_rate": null,
+    "tax_or_other_variable_cost": null,
+    "skus": [],
+    "channels": [],
+    "historical_funnel_metrics": {},
+    "inventory_or_capacity": ""
+  },
+  "organization": {
+    "decision_owner": "",
+    "project_owner": "",
+    "compliance_owner": "",
+    "available_assets": [],
+    "available_partners": []
+  },
+  "constraints": {
+    "regulatory": [],
+    "platform": [],
+    "brand": [],
+    "excluded_audiences_or_channels": [],
+    "dependencies": []
+  }
+}
